@@ -1,0 +1,8 @@
+#typeform {
+  border: 1px solid #dde5e8;
+  margin-top: 30px;
+}
+
+#typeform > div {
+  height: 600px;
+}

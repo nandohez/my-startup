@@ -1,0 +1,27 @@
+.navbar {
+  background-color: #0e1a24;
+  padding: 14px 0px;
+}
+
+.navbar .container {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+#logo {
+  color: white;
+  font-family: 'Instrument Serif', serif;
+  font-size: 28px;
+}
+
+.navbar .list-inline {
+  margin: 0px;
+}
+
+.navbar .list-inline a {
+  color: white;
+  font-size: 15px;
+}

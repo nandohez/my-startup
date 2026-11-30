@@ -1,0 +1,70 @@
+/* Importing Google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
+
+/* Importing component files */
+@import url("components/container.css");
+@import url("components/section.css");
+@import url("components/text.css");
+@import url("components/image.css");
+@import url("components/list.css");
+@import url("components/split.css");
+@import url("components/navbar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/steps.css");
+@import url("components/typeform.css");
+@import url("components/footer.css");
+
+/* General style rules for fonts and colors */
+body {
+  background-color: white;
+  color: #5f6e77;
+  font-family: 'Geist', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  color: #123c4f;
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 56px;
+}
+
+h2 {
+  font-size: 38px;
+  margin-top: 0px;
+}
+
+h3 {
+  font-size: 24px;
+  margin-top: 0px;
+}
+
+a {
+  color: #123c4f;
+  text-decoration: none;
+}
+
+/* Smaller headers on smaller screens, from the least specific condition to the most specific */
+@media (max-width: 860px) {
+  h1 {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+}

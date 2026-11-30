@@ -1,0 +1,23 @@
+.container {
+  margin: 0px auto;
+  width: 1000px;
+}
+
+/* Responsive container, from the least specific condition to the most specific */
+@media (max-width: 1060px) {
+  .container {
+    width: 800px;
+  }
+}
+
+@media (max-width: 860px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: 300px;
+  }
+}

@@ -1,0 +1,25 @@
+.steps-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 50px;
+}
+
+.number-circle {
+  align-items: center;
+  background-color: #123c4f;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  font-weight: 600;
+  height: 40px;
+  justify-content: center;
+  margin-bottom: 15px;
+  width: 40px;
+}
+
+@media (max-width: 860px) {
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

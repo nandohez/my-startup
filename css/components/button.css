@@ -1,0 +1,17 @@
+.btn-cyan {
+  background-color: #39c6d6;
+  border-radius: 5px;
+  color: #0e1a24;
+  display: inline-block;
+  font-weight: 500;
+  padding: 12px 24px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-cyan:hover {
+  background-color: #d7f3f6;
+}
+
+.navbar .list-inline a.btn-cyan {
+  color: #0e1a24;
+}
